@@ -1,0 +1,1503 @@
+{
+  "project": "Wake Park de Setúbal",
+  "parcel": "Herdade das Santas, Setúbal — parcela de 269 400 m²",
+  "language": "pt-PT",
+  "generated": "2026-12-24",
+  "sources": [
+    "Memória Descritiva e Justificativa — Atualização 2026 (v4, 27/11/2026)",
+    "Planta de implantação LT-08-01 (88/2025, rev. 8, julho de 2025, 1/2000), verificada diretamente sobre a folha",
+    "Declaração da Câmara Municipal de Setúbal (2021)"
+  ],
+  "disclaimer": "Imagens ilustrativas — não substituem as peças desenhadas do projeto nem dispensam as aprovações aplicáveis.",
+  "land_use": {
+    "parcel_m2": 269400,
+    "intervention_m2": 169787,
+    "conservation_m2": 99613,
+    "conservation_pct": 37,
+    "public_use_m2": 97819,
+    "public_use_pct": 36,
+    "commercial_m2": 71968,
+    "commercial_pct": 27,
+    "note": "Distribuição segundo a Declaração da CMS 2021 (ponto 3) e o Protocolo de 29/02/2016."
+  },
+  "orientation": {
+    "reference": "Planta de Implantação LT-08-01 (processo 88/2025, rev. 8, G/F Arquitectos, julho 2025, escala 1/2000, folha A0)",
+    "north_deg": 0.0,
+    "north_deg_definition": "Ângulo do Norte geográfico medido no sentido horário a partir do topo da folha. 0 = o Norte aponta exatamente para o topo da folha.",
+    "north_arrow": {
+      "location": "Dentro da caixa da legenda, a nascente da planta (círculo com agulha vertical, por cima do texto \"PLANTA / Escala 1/2000\")",
+      "position_lt150_px": [
+        4178,
+        1857
+      ],
+      "measured_deviation_deg": 0.0,
+      "note": "A metade superior da agulha está preenchida a preto e aponta para cima; a agulha é vertical (desvio < 0,5°)."
+    },
+    "axes": {
+      "north": "-z",
+      "south": "+z",
+      "east": "+x",
+      "west": "-x"
+    },
+    "sheet": {
+      "up": "norte",
+      "down": "sul",
+      "right": "este",
+      "left": "oeste"
+    },
+    "frame": {
+      "description": "Caixa envolvente da parcela na LT-08-01 rasterizada a 150 dpi (px). É a mesma caixa usada antes sobre a planta ilustrada, reprojetada para a LT-08-01.",
+      "lt150_px": {
+        "x0": 2210.1,
+        "y0": 679.8,
+        "x1": 3980.4,
+        "y1": 3659.3
+      },
+      "size_px": [
+        1770.3,
+        2979.5
+      ],
+      "scale_px_per_m": 2.9528,
+      "size_m_approx": [
+        599.5,
+        1009.1
+      ]
+    },
+    "map_pos_definition": "x,z = canto noroeste da caixa envolvente alinhada aos eixos (N/S/E/O); width, depth = dimensões dessa caixa, normalizadas 0–1 na caixa da parcela. rotation_deg = ângulo do eixo maior do retângulo mínimo da zona, em graus no sentido horário a partir do Norte (0 = eixo maior norte–sul; positivo = o eixo roda para nascente quando se desce para sul, direção NO–SE; negativo = direção NE–SO). center = centroide do polígono. polygon = contorno da zona em coordenadas normalizadas.",
+    "illustrated_plan_check": {
+      "file": "renders_2026-11-27/00_planta_ilustrada/WakePark_Planta_Ilustrada_A_2026-11-27.png",
+      "result": "Mesma orientação da LT-08-01: sem espelhamento; rotação -0,04° (registo ICP dos contornos de água, erro mediano < 1 px); seta de Norte também aponta para o topo. As posições antigas não estavam rodadas nem espelhadas, mas algumas caixas estavam deslocadas ou mal dimensionadas (ver validation)."
+    },
+    "validation": [
+      {
+        "id": "lago-principal",
+        "previous": {
+          "x": 0.364,
+          "z": 0.34,
+          "width": 0.369,
+          "depth": 0.258
+        },
+        "corrected": {
+          "x": 0.3682,
+          "z": 0.3404,
+          "width": 0.3525,
+          "depth": 0.2561,
+          "rotation_deg": 3.8
+        },
+        "center_shift_east_m": -2.4,
+        "center_shift_south_m": -0.6,
+        "note": "Posição e dimensão já coincidiam com a LT-08-01. Acrescentado rotation_deg e o polígono da ilha."
+      },
+      {
+        "id": "pista-iniciacao",
+        "previous": {
+          "x": 0.396,
+          "z": 0.213,
+          "width": 0.181,
+          "depth": 0.126
+        },
+        "corrected": {
+          "x": 0.3999,
+          "z": 0.2152,
+          "width": 0.1723,
+          "depth": 0.1208,
+          "rotation_deg": -32.5
+        },
+        "center_shift_east_m": -0.3,
+        "center_shift_south_m": -0.4,
+        "note": "Posição já coincidia. Retângulo alongado com eixo maior a cerca de -32° (direção NNO–SSE): a ponta norte fica a poente e a ponta sul a nascente. Fica a norte do lago principal, ligeiramente a poente do centro do lago."
+      },
+      {
+        "id": "bar-restaurante",
+        "previous": {
+          "x": 0.4,
+          "z": 0.316,
+          "width": 0.062,
+          "depth": 0.03
+        },
+        "corrected": {
+          "x": 0.41,
+          "z": 0.3196,
+          "width": 0.0836,
+          "depth": 0.0463,
+          "rotation_deg": 36.9
+        },
+        "center_shift_east_m": 12.5,
+        "center_shift_south_m": 11.9,
+        "note": "A caixa antiga estava deslocada cerca de 15 m para noroeste e era demasiado pequena: cobria sobretudo as árvores/terraço e só parte do edifício. Corrigida para o conjunto bar + esplanada (Zona 24) na margem noroeste do lago principal, a poente da ponta sul da pista de iniciação."
+      },
+      {
+        "id": "piscina-ondas",
+        "previous": {
+          "x": 0.398,
+          "z": 0.289,
+          "width": 0.037,
+          "depth": 0.014
+        },
+        "corrected": {
+          "x": 0.401,
+          "z": 0.2877,
+          "width": 0.0339,
+          "depth": 0.0161,
+          "rotation_deg": 57.4
+        },
+        "center_shift_east_m": 0.9,
+        "center_shift_south_m": -0.3,
+        "note": "Posição praticamente correta (pequeno retângulo a poente da pista de iniciação, entre esta e a linha de água). Acrescentada a rotação: eixo maior a cerca de +57° (direção NE–SO)."
+      },
+      {
+        "id": "hortas-pedagogicas",
+        "previous": {
+          "x": 0.204,
+          "z": 0.062,
+          "width": 0.102,
+          "depth": 0.065
+        },
+        "corrected": {
+          "x": 0.1841,
+          "z": 0.043,
+          "width": 0.1271,
+          "depth": 0.0866,
+          "rotation_deg": -30.2
+        },
+        "center_shift_east_m": -4.4,
+        "center_shift_south_m": -8.3,
+        "note": "A caixa antiga estava deslocada para nascente e era demasiado pequena: deixava de fora a parte poente das hortas. Corrigida pelo contorno real (área do contorno ~3 370 m² vs 3 542 m²). Eixo maior a cerca de -37° (NNO–SSE)."
+      },
+      {
+        "id": "lazer-publico",
+        "previous": {
+          "x": 0.15,
+          "z": 0.189,
+          "width": 0.169,
+          "depth": 0.137
+        },
+        "corrected": {
+          "x": 0.114,
+          "z": 0.2021,
+          "width": 0.1921,
+          "depth": 0.1437,
+          "rotation_deg": -0.7
+        },
+        "center_shift_east_m": -14.7,
+        "center_shift_south_m": 16.6,
+        "note": "Núcleo de lazer a poente (skate 17, escalada 04, boulder 05, parque infantil 19, insufláveis 16, apoio 27). A caixa antiga começava demasiado a nascente e terminava a norte do limite sul; ajustada ao núcleo entre o estacionamento (norte) e o aldeamento (sul)."
+      },
+      {
+        "id": "sapal-aves",
+        "previous": {
+          "x": 0.335,
+          "z": 0.605,
+          "width": 0.662,
+          "depth": 0.393
+        },
+        "corrected": {
+          "x": 0.3287,
+          "z": 0.6015,
+          "width": 0.6666,
+          "depth": 0.396,
+          "rotation_deg": -36.4
+        },
+        "center_shift_east_m": -2.4,
+        "center_shift_south_m": -2.0,
+        "note": "Caixa antiga praticamente correta. Substituída por polígono que segue o limite da reserva a sul (área ~91 000–99 000 m²). Observatórios 29 localizados."
+      },
+      {
+        "id": "estacionamento",
+        "previous": {
+          "x": 0.096,
+          "z": 0.128,
+          "width": 0.131,
+          "depth": 0.13
+        },
+        "corrected": {
+          "x": 0.0858,
+          "z": 0.0491,
+          "width": 0.1548,
+          "depth": 0.1483,
+          "rotation_deg": -6.1
+        },
+        "center_shift_east_m": 1.0,
+        "center_shift_south_m": -70.4,
+        "note": "A caixa antiga estava deslocada cerca de 70 m para sul: cobria a metade sul do estacionamento e invadia a zona de lazer. Corrigida para o estacionamento real (Zona 23), a noroeste, entre o limite poente e a linha de água."
+      },
+      {
+        "id": "aldeamento-turistico",
+        "previous": {
+          "x": 0.212,
+          "z": 0.34,
+          "width": 0.104,
+          "depth": 0.228
+        },
+        "corrected": {
+          "x": 0.2361,
+          "z": 0.3464,
+          "width": 0.0779,
+          "depth": 0.2202,
+          "rotation_deg": 0.0
+        },
+        "center_shift_east_m": 6.6,
+        "center_shift_south_m": 2.5,
+        "note": "A caixa antiga estava cerca de 7 m deslocada para poente e era mais larga, incluindo a estrada poente. Corrigida pelo contorno do recinto verde da Zona 14 (bungalows), faixa poente entre o caminho poente e a linha de água, a poente do lago principal."
+      }
+    ]
+  },
+  "coordinate_system": {
+    "description": "map_pos normalizado (0–1) sobre a caixa envolvente da parcela na planta LT-08-01, com o Norte no topo da folha. x cresce para nascente (+x = Este), z cresce para sul (+z = Sul). Ver orientation.",
+    "frame_px_illustrated_plan": {
+      "x0": 600,
+      "y0": 560,
+      "x1": 3199,
+      "y1": 4941
+    },
+    "frame_size_m_approx": {
+      "width": 602,
+      "depth": 1014
+    },
+    "scale_px_per_m": 4.32,
+    "threejs_hint": "Cena com norte = -Z: posX = (center.x - 0.5) * largura_m; posZ = (center.z - 0.5) * profundidade_m. Rodar o objeto em torno de Y por -rotation_deg (rotation_deg é horário visto de cima; em Three.js a rotação Y positiva é anti-horária vista de cima).",
+    "frame_px_lt150": {
+      "x0": 2210.1,
+      "y0": 679.8,
+      "x1": 3980.4,
+      "y1": 3659.3
+    },
+    "scale_px_per_m_lt150": 2.9528
+  },
+  "overview": {
+    "render_file": "renders/vista-aerea-global.webp",
+    "aerial_video": "renders/vista-aerea-loop.mp4",
+    "poster_file": "renders/vista-aerea-global.webp",
+    "render_source": "Regenerado no Higgsfield (gpt_image_2_6) em 24/12/2026 após validação com a planta LT-08-01; vista de sul para norte, norte no topo.",
+    "note": "Vista aérea ilustrativa do conjunto, com o norte no topo: estacionamento a noroeste e hortas a nordeste, zona de lazer e aldeamento na faixa poente, pista de iniciação (eixo NNO–SSE) a norte do lago principal, bar na margem noroeste do lago principal, lago principal com ilha ao centro e reserva lagunar/sapal a sul."
+  },
+  "zones": [
+    {
+      "id": "lago-principal",
+      "code": "Zona 11 (ilha: Zona 20)",
+      "name": "Lago Principal & Cabo de Wakeboard",
+      "category": "Exploração Náutica e Apoio",
+      "area_m2": 35123,
+      "area_label": "35 123 m² de água; ilha central 10 360 m²",
+      "short_summary": "Lago principal de wakeboard com ilha central arborizada e sistema de cabo de cinco mastros.",
+      "description_paragraphs": [
+        "O lago principal (Zona 11) tem 35 123 m² de água e uma ilha central (Zona 20) de 10 360 m², à cota 3,75. É o plano de água central do parque, a sul do bar/restaurante, e é contornado a nascente pelo percurso perimetral com ciclovia (Zona 25).",
+        "Tal como a pista de iniciação, o lago é impermeabilizado com tela própria, para evitar a contaminação da envolvente e manter a água transparente e de boa qualidade. É alimentado por furos e o nível é mantido por controlo automático com bombagem noturna. A condição 9 da DIA determina que a água dos lagos seja tratada unicamente por oxigenação mecânica e injeção de ozono.",
+        "O sistema de cable park, de fabrico alemão, funciona com um cabo de tração contínuo sobre roldanas apoiadas em quatro ou cinco postes de aço, com velocidade regulável. Tem acionamento elétrico, baixo ruído e dispensa embarcações a combustível. Por segurança, todos os utilizadores usam colete e capacete. A ilha é permeável e dispõe de infraestruturas para eventos."
+      ],
+      "highlights": [
+        "35 123 m² de água",
+        "Ilha central de 10 360 m²",
+        "Cabo de tração elétrico, sem embarcações a combustível",
+        "Água tratada por oxigenação mecânica e ozono (DIA, condição 9)"
+      ],
+      "map_pos": {
+        "x": 0.3682,
+        "z": 0.3404,
+        "width": 0.3525,
+        "depth": 0.2561,
+        "rotation_deg": 3.8,
+        "center": {
+          "x": 0.5263,
+          "z": 0.4704
+        },
+        "oriented_size_m": {
+          "length": 255.3,
+          "width": 205.6
+        },
+        "polygon": [
+          [
+            0.7004,
+            0.5471
+          ],
+          [
+            0.5326,
+            0.5965
+          ],
+          [
+            0.405,
+            0.5693
+          ],
+          [
+            0.3682,
+            0.5273
+          ],
+          [
+            0.3858,
+            0.3716
+          ],
+          [
+            0.4688,
+            0.3404
+          ],
+          [
+            0.6287,
+            0.3622
+          ],
+          [
+            0.7207,
+            0.4488
+          ]
+        ],
+        "polygon_lt150_px": [
+          [
+            3450,
+            2310
+          ],
+          [
+            3153,
+            2457
+          ],
+          [
+            2927,
+            2376
+          ],
+          [
+            2862,
+            2251
+          ],
+          [
+            2893,
+            1787
+          ],
+          [
+            3040,
+            1694
+          ],
+          [
+            3323,
+            1759
+          ],
+          [
+            3486,
+            2017
+          ]
+        ]
+      },
+      "render_file": "renders/lago-principal.webp",
+      "extra_renders": [
+        "renders/lago-principal-esplanada.webp"
+      ],
+      "render_source": "Reutilizado de renders_2026-11-27/02_wakepark",
+      "map_pos_previous": {
+        "x": 0.364,
+        "z": 0.34,
+        "width": 0.369,
+        "depth": 0.258
+      },
+      "island_polygon": [
+        [
+          0.6117,
+          0.5132
+        ],
+        [
+          0.5157,
+          0.5371
+        ],
+        [
+          0.4722,
+          0.524
+        ],
+        [
+          0.4739,
+          0.4102
+        ],
+        [
+          0.5434,
+          0.4032
+        ],
+        [
+          0.5637,
+          0.4105
+        ],
+        [
+          0.6315,
+          0.4746
+        ]
+      ],
+      "aerial_pin": {
+        "x": 59,
+        "y": 53.5
+      }
+    },
+    {
+      "id": "pista-iniciacao",
+      "code": "Zona 11 (pista de iniciação)",
+      "name": "Pista de Iniciação / Wakeboard 2.0",
+      "category": "Exploração Náutica e Apoio",
+      "area_m2": 7172,
+      "area_label": "7 172 m²",
+      "short_summary": "Lago alongado de iniciação com cabo reto de dois mastros, para aprendizagem e escolas.",
+      "description_paragraphs": [
+        "A pista de iniciação Wakeboard 2.0 é um lago alongado de 7 172 m², a nascente da linha de água, no centro-norte do parque. Fica entre o lago pequeno (Zona 10) e o lago principal, a nordeste do bar/restaurante.",
+        "Tem um cabo reto de dois mastros e destina-se à aprendizagem e ao treino, antes da passagem para o lago principal. Junto dela ficam a piscina de ondas estáticas (Zona 32) e o parque infantil (Zona 19).",
+        "Tal como o lago principal, é impermeabilizada com tela e usa equipamento de cable park de fabrico alemão, de acionamento elétrico e baixo ruído. O praticante recolhe o equipamento no espaço de entrega integrado no corpo do restaurante."
+      ],
+      "highlights": [
+        "7 172 m² inscritos na planta",
+        "Cabo reto de dois mastros",
+        "Junto à piscina de ondas estáticas (15 × 10 m, 150 m²) e ao parque infantil"
+      ],
+      "map_pos": {
+        "x": 0.3999,
+        "z": 0.2152,
+        "width": 0.1723,
+        "depth": 0.1208,
+        "rotation_deg": -32.5,
+        "center": {
+          "x": 0.4862,
+          "z": 0.2755
+        },
+        "oriented_size_m": {
+          "length": 118.7,
+          "width": 58.4
+        },
+        "polygon": [
+          [
+            0.5722,
+            0.3125
+          ],
+          [
+            0.4936,
+            0.336
+          ],
+          [
+            0.3999,
+            0.2491
+          ],
+          [
+            0.4004,
+            0.238
+          ],
+          [
+            0.479,
+            0.2152
+          ],
+          [
+            0.5722,
+            0.3021
+          ]
+        ],
+        "polygon_lt150_px": [
+          [
+            3223,
+            1611
+          ],
+          [
+            3084,
+            1681
+          ],
+          [
+            2918,
+            1422
+          ],
+          [
+            2919,
+            1389
+          ],
+          [
+            3058,
+            1321
+          ],
+          [
+            3223,
+            1580
+          ]
+        ]
+      },
+      "render_file": "renders/pista-iniciacao.webp",
+      "render_source": "Reutilizado de renders_2026-11-27/03_zona_treino",
+      "map_pos_previous": {
+        "x": 0.396,
+        "z": 0.213,
+        "width": 0.181,
+        "depth": 0.126
+      },
+      "aerial_pin": {
+        "x": 48.7,
+        "y": 31
+      }
+    },
+    {
+      "id": "bar-restaurante",
+      "code": "Zona 24",
+      "name": "Bar, Restaurante & Esplanada",
+      "category": "Exploração Náutica e Apoio",
+      "area_m2": 1079,
+      "area_label": "1 079 m² (plataforma)",
+      "short_summary": "Edifício central sobre palafita, entre os lagos, com esplanada virada para o lago principal.",
+      "description_paragraphs": [
+        "O bar/restaurante (Zona 24) é o edifício central e mais emblemático do parque. Fica na margem noroeste do lago principal, entre a pista de iniciação (a nordeste) e o lago principal (a sul/sudeste), virado para o lago principal.",
+        "Funciona como restaurante de refeições rápidas às horas das refeições e como bar/esplanada no resto do dia. Tem cozinha completa, preparada para dias normais e de eventos. No mesmo corpo ficam a loja de merchandising, as instalações sanitárias (incluindo para mobilidade condicionada) e o espaço de entrega de equipamentos de wake.",
+        "A estrutura é metálica pré-fabricada sobre palafita, com subestrutura e revestimentos em madeira, metal e vidro. A cobertura é acessível e acolhe a receção institucional de eventos e o posto de observação de júris. A plataforma tem 1 079 m² (cerca de 850 m² só para restaurante, esplanada e circulações). A esplanada está orientada a SSE, com vista sobre a ilha central, a cerca de 65–70 m."
+      ],
+      "highlights": [
+        "Plataforma de 1 079 m²",
+        "Estrutura metálica sobre palafita, em madeira e vidro",
+        "Cobertura acessível para eventos e júris",
+        "Lotação máxima de 200 pessoas (proposta de DIA 2019)"
+      ],
+      "map_pos": {
+        "x": 0.41,
+        "z": 0.3196,
+        "width": 0.0836,
+        "depth": 0.0463,
+        "rotation_deg": 36.9,
+        "center": {
+          "x": 0.45,
+          "z": 0.3434
+        },
+        "oriented_size_m": {
+          "length": 45.7,
+          "width": 36.0
+        },
+        "polygon": [
+          [
+            0.4338,
+            0.325
+          ],
+          [
+            0.4586,
+            0.3196
+          ],
+          [
+            0.4936,
+            0.337
+          ],
+          [
+            0.4665,
+            0.3585
+          ],
+          [
+            0.4372,
+            0.3659
+          ],
+          [
+            0.41,
+            0.3545
+          ]
+        ],
+        "polygon_lt150_px": [
+          [
+            2978,
+            1648
+          ],
+          [
+            3022,
+            1632
+          ],
+          [
+            3084,
+            1684
+          ],
+          [
+            3036,
+            1748
+          ],
+          [
+            2984,
+            1770
+          ],
+          [
+            2936,
+            1736
+          ]
+        ]
+      },
+      "render_file": "renders/bar-restaurante.webp",
+      "render_source": "Reutilizado de renders_2026-11-27/04_restaurante",
+      "map_pos_previous": {
+        "x": 0.4,
+        "z": 0.316,
+        "width": 0.062,
+        "depth": 0.03
+      },
+      "aerial_pin": {
+        "x": 45.8,
+        "y": 41.5
+      }
+    },
+    {
+      "id": "piscina-ondas",
+      "code": "Zona 32",
+      "name": "Piscina de Ondas Estáticas",
+      "category": "Exploração Náutica e Apoio",
+      "area_m2": 150,
+      "area_label": "150 m² (15 × 10 m)",
+      "short_summary": "Piscina de ondas estáticas de 15 × 10 m, junto à pista de iniciação.",
+      "description_paragraphs": [
+        "A piscina de ondas estáticas (Zona 32) mede 15 × 10 m (150 m²) e é um equipamento pré-concebido. Fica na zona de treino, a poente da pista de iniciação e junto ao parque infantil (Zona 19).",
+        "É um equipamento complementar ao programa náutico do parque e permite praticar surf em onda estática. A receção do aldeamento, os balneários e os serviços de apoio (Zona 8) dão apoio também à piscina."
+      ],
+      "highlights": [
+        "150 m² (15 × 10 m)",
+        "Equipamento pré-concebido",
+        "Junto à pista de iniciação e ao parque infantil"
+      ],
+      "map_pos": {
+        "x": 0.401,
+        "z": 0.2877,
+        "width": 0.0339,
+        "depth": 0.0161,
+        "rotation_deg": 57.4,
+        "center": {
+          "x": 0.4181,
+          "z": 0.2957
+        },
+        "oriented_size_m": {
+          "length": 19.1,
+          "width": 7.8
+        },
+        "polygon": [
+          [
+            0.4349,
+            0.2937
+          ],
+          [
+            0.4083,
+            0.3038
+          ],
+          [
+            0.401,
+            0.2974
+          ],
+          [
+            0.4281,
+            0.2877
+          ]
+        ],
+        "polygon_lt150_px": [
+          [
+            2980,
+            1555
+          ],
+          [
+            2933,
+            1585
+          ],
+          [
+            2920,
+            1566
+          ],
+          [
+            2968,
+            1537
+          ]
+        ]
+      },
+      "render_file": "renders/piscina-ondas.webp",
+      "render_source": "Reutilizado de renders_2026-11-27/03_zona_treino",
+      "map_pos_previous": {
+        "x": 0.398,
+        "z": 0.289,
+        "width": 0.037,
+        "depth": 0.014
+      },
+      "aerial_pin": {
+        "x": 41.3,
+        "y": 34.5
+      }
+    },
+    {
+      "id": "hortas-pedagogicas",
+      "code": "Zona 01",
+      "name": "Hortas Pedagógicas",
+      "category": "Fruição Pública Gratuita",
+      "area_m2": 3542,
+      "area_label": "3 542 m²",
+      "short_summary": "Hortas de agricultura biológica de demonstração junto à entrada norte, para escolas e comunidade.",
+      "description_paragraphs": [
+        "As hortas pedagógicas (Zona 01) ocupam 3 542 m² a norte do empreendimento, em solos RAN, na lateral da entrada norte, numa posição de destaque frontal para os acessos. O recinto é alongado, no sentido NNW-SSE, e organiza-se por um caminho central, com talhões em faixas perpendiculares e arborização no contorno.",
+        "O programa prevê a demonstração de agricultura biológica regional para turistas, visitantes e escolas, através de protocolos, com visitas escolares. Os arrumos são pequenos abrigos pré-fabricados em madeira maciça, sobre estacas e amovíveis.",
+        "As hortas foram propostas pelo promotor e pelo autor do projeto a partir de dezembro de 2023. Têm dupla justificação: devolver uma utilização agrícola aos solos de maior aptidão (Aa(h)) e criar valor social e educativo, incluindo hortas comunitárias organizadas, a exemplo do que o Município faz noutras zonas do concelho."
+      ],
+      "highlights": [
+        "3 542 m² junto à entrada norte",
+        "Agricultura biológica de demonstração e visitas escolares",
+        "Abrigos de arrumos em madeira sobre estacas, amovíveis",
+        "Uso agrícola dos solos RAN Aa(h)"
+      ],
+      "map_pos": {
+        "x": 0.1841,
+        "z": 0.043,
+        "width": 0.1271,
+        "depth": 0.0866,
+        "rotation_deg": -30.2,
+        "center": {
+          "x": 0.2427,
+          "z": 0.0801
+        },
+        "oriented_size_m": {
+          "length": 93.6,
+          "width": 41.9
+        },
+        "polygon": [
+          [
+            0.1909,
+            0.0447
+          ],
+          [
+            0.2248,
+            0.043
+          ],
+          [
+            0.2942,
+            0.0914
+          ],
+          [
+            0.3112,
+            0.1105
+          ],
+          [
+            0.2507,
+            0.1296
+          ],
+          [
+            0.1841,
+            0.0615
+          ]
+        ],
+        "polygon_lt150_px": [
+          [
+            2548,
+            813
+          ],
+          [
+            2608,
+            808
+          ],
+          [
+            2731,
+            952
+          ],
+          [
+            2761,
+            1009
+          ],
+          [
+            2654,
+            1066
+          ],
+          [
+            2536,
+            863
+          ]
+        ]
+      },
+      "render_file": "renders/hortas-pedagogicas.webp",
+      "extra_renders": [
+        "renders/hortas-pedagogicas-nivel-olhos.webp"
+      ],
+      "render_source": "Reutilizado de renders_2026-11-27/01_hortas",
+      "map_pos_previous": {
+        "x": 0.204,
+        "z": 0.062,
+        "width": 0.102,
+        "depth": 0.065
+      },
+      "aerial_pin": {
+        "x": 37.3,
+        "y": 26.3
+      }
+    },
+    {
+      "id": "lazer-publico",
+      "code": "Zonas 04, 05, 17, 19 e 25 (entre outras)",
+      "name": "Espaços Públicos de Lazer e Desporto Gratuitos",
+      "category": "Fruição Pública Gratuita",
+      "area_m2": 97819,
+      "area_label": "97 819 m² (36% da parcela)",
+      "short_summary": "Espaços de fruição pública de acesso livre e utilização gratuita: parque infantil, skate, escalada, ciclovia e percursos.",
+      "description_paragraphs": [
+        "Segundo a Declaração da Câmara Municipal de Setúbal (2021) e o Protocolo de 29/02/2016, cerca de 97 819 m² (36%) da parcela ficam afetos a espaços de fruição pública e a equipamentos públicos de lazer, de acesso livre e utilização gratuita.",
+        "Pelo protocolo, a Mir Veika obriga-se a construir as ciclovias e os percursos pedonais e a instalar o observatório de aves, o jardim público, o parque infantil, os circuitos e equipamentos desportivos ao ar livre, o recinto de skate, o espaço para BMX e o estacionamento público, assegurando ainda a limpeza, conservação e manutenção destas áreas.",
+        "No projeto, estes espaços incluem o parque infantil (Zona 19, recinto de 1 458 m², com equipamentos homologados em madeira), o skate (Zona 17, 1 020 m², de acesso livre), a escalada (Zona 04, 122 m²), o boulder (Zona 05, 140 m²) e a ciclovia e o percurso perimetral (Zona 25). O ginásio ao ar livre (Zona 7) está previsto para a 2.ª fase. O espaço para BMX não está identificado como tal na memória descritiva."
+      ],
+      "highlights": [
+        "97 819 m² (36%) de fruição pública gratuita",
+        "Parque infantil: recinto de 1 458 m²",
+        "Skate: 1 020 m², acesso livre",
+        "Ciclovia e percursos pedonais perimetrais"
+      ],
+      "map_pos": {
+        "x": 0.114,
+        "z": 0.2021,
+        "width": 0.1921,
+        "depth": 0.1437,
+        "rotation_deg": -0.7,
+        "center": {
+          "x": 0.2119,
+          "z": 0.2664
+        },
+        "oriented_size_m": {
+          "length": 145.9,
+          "width": 113.8
+        },
+        "polygon": [
+          [
+            0.1157,
+            0.2021
+          ],
+          [
+            0.1977,
+            0.2041
+          ],
+          [
+            0.2796,
+            0.2055
+          ],
+          [
+            0.3038,
+            0.2182
+          ],
+          [
+            0.3061,
+            0.3256
+          ],
+          [
+            0.288,
+            0.3424
+          ],
+          [
+            0.2428,
+            0.3458
+          ],
+          [
+            0.2202,
+            0.329
+          ],
+          [
+            0.192,
+            0.2954
+          ],
+          [
+            0.1525,
+            0.2686
+          ],
+          [
+            0.1299,
+            0.2417
+          ],
+          [
+            0.114,
+            0.2182
+          ]
+        ],
+        "polygon_lt150_px": [
+          [
+            2415,
+            1282
+          ],
+          [
+            2560,
+            1288
+          ],
+          [
+            2705,
+            1292
+          ],
+          [
+            2748,
+            1330
+          ],
+          [
+            2752,
+            1650
+          ],
+          [
+            2720,
+            1700
+          ],
+          [
+            2640,
+            1710
+          ],
+          [
+            2600,
+            1660
+          ],
+          [
+            2550,
+            1560
+          ],
+          [
+            2480,
+            1480
+          ],
+          [
+            2440,
+            1400
+          ],
+          [
+            2412,
+            1330
+          ]
+        ]
+      },
+      "map_pos_note": "A caixa delimita o núcleo de equipamentos de lazer a poente (skate, escalada, boulder, parque infantil). Os percursos e a ciclovia estendem-se por todo o parque.",
+      "render_file": "renders/lazer-publico.webp",
+      "render_source": "Gerado no Higgsfield (gpt_image_2_6) em 24/12/2026",
+      "map_pos_previous": {
+        "x": 0.15,
+        "z": 0.189,
+        "width": 0.169,
+        "depth": 0.137
+      },
+      "aerial_pin": {
+        "x": 26,
+        "y": 36
+      }
+    },
+    {
+      "id": "sapal-aves",
+      "code": "Zona 12/13 (observatórios: Zona 29)",
+      "name": "Zona de Sapal, Conservação & Observação de Aves",
+      "category": "Conservação Ambiental",
+      "area_m2": 99613,
+      "area_label": "99 613 m² (37% da parcela)",
+      "short_summary": "Zona lagunar e de sapal a sul, vedada e sem intervenção, observada a partir de dois observatórios de aves fora do recinto.",
+      "description_paragraphs": [
+        "A zona de reserva (Zona 12/13) ocupa 99 613 m² (37%) a sul da parcela e fica afeta à conservação da natureza e da biodiversidade, abrangendo a área de sapal. Não é objeto de intervenção nem de ocupação física.",
+        "A zona fica vedada (a condição 7 da DIA exige a vedação total da área de sapal) e inclui um lago natural para aves com 10 a 40 cm de profundidade. Serão colocadas duas torres/observatórios de observação de aves fora do recinto, pré-fabricados em madeira (Zona 29).",
+        "Segundo a Declaração da CMS de 2021, a implantação do projeto apoia a valorização ambiental e comunitária da zona lagunar de reserva, e a preservação da fauna e flora locais fica a cargo, sobretudo, do investidor privado. As visitas escolares de educação ambiental observam a reserva a partir dos observatórios."
+      ],
+      "highlights": [
+        "99 613 m² (37%) de conservação",
+        "Sem intervenção nem ocupação física",
+        "Zona vedada (DIA, condição 7)",
+        "Dois observatórios de aves em madeira, fora do recinto"
+      ],
+      "map_pos": {
+        "x": 0.3287,
+        "z": 0.6015,
+        "width": 0.6666,
+        "depth": 0.396,
+        "rotation_deg": -36.4,
+        "center": {
+          "x": 0.6757,
+          "z": 0.7612
+        },
+        "oriented_size_m": {
+          "length": 468.4,
+          "width": 307.1
+        },
+        "polygon": [
+          [
+            0.3287,
+            0.6015
+          ],
+          [
+            0.3558,
+            0.631
+          ],
+          [
+            0.3897,
+            0.678
+          ],
+          [
+            0.4377,
+            0.7452
+          ],
+          [
+            0.5083,
+            0.8156
+          ],
+          [
+            0.5874,
+            0.8794
+          ],
+          [
+            0.6608,
+            0.9298
+          ],
+          [
+            0.7117,
+            0.9667
+          ],
+          [
+            0.7411,
+            0.9975
+          ],
+          [
+            0.7908,
+            0.9633
+          ],
+          [
+            0.8755,
+            0.9063
+          ],
+          [
+            0.9546,
+            0.8391
+          ],
+          [
+            0.9953,
+            0.7888
+          ],
+          [
+            0.9857,
+            0.7217
+          ],
+          [
+            0.9489,
+            0.6579
+          ],
+          [
+            0.8924,
+            0.6243
+          ],
+          [
+            0.7851,
+            0.6294
+          ],
+          [
+            0.6721,
+            0.6277
+          ],
+          [
+            0.5027,
+            0.6143
+          ],
+          [
+            0.3897,
+            0.6059
+          ]
+        ],
+        "polygon_lt150_px": [
+          [
+            2792,
+            2472
+          ],
+          [
+            2840,
+            2560
+          ],
+          [
+            2900,
+            2700
+          ],
+          [
+            2985,
+            2900
+          ],
+          [
+            3110,
+            3110
+          ],
+          [
+            3250,
+            3300
+          ],
+          [
+            3380,
+            3450
+          ],
+          [
+            3470,
+            3560
+          ],
+          [
+            3522,
+            3652
+          ],
+          [
+            3610,
+            3550
+          ],
+          [
+            3760,
+            3380
+          ],
+          [
+            3900,
+            3180
+          ],
+          [
+            3972,
+            3030
+          ],
+          [
+            3955,
+            2830
+          ],
+          [
+            3890,
+            2640
+          ],
+          [
+            3790,
+            2540
+          ],
+          [
+            3600,
+            2555
+          ],
+          [
+            3400,
+            2550
+          ],
+          [
+            3100,
+            2510
+          ],
+          [
+            2900,
+            2485
+          ]
+        ]
+      },
+      "render_file": "renders/sapal-aves.webp",
+      "render_source": "Gerado no Higgsfield (gpt_image_2_6) em 24/12/2026",
+      "map_pos_previous": {
+        "x": 0.335,
+        "z": 0.605,
+        "width": 0.662,
+        "depth": 0.393
+      },
+      "bird_towers": [
+        {
+          "label": "Observatório de aves 29",
+          "x": 0.4247,
+          "z": 0.6519,
+          "where": "limite poente da reserva, junto à margem sul do lago principal"
+        },
+        {
+          "label": "Observatório de aves 29",
+          "x": 0.7524,
+          "z": 0.9271,
+          "where": "extremo sul da reserva"
+        }
+      ],
+      "aerial_pin": {
+        "x": 47.5,
+        "y": 77.5
+      }
+    },
+    {
+      "id": "estacionamento",
+      "code": "Zona 23",
+      "name": "Estacionamento Público & Acessos",
+      "category": "Fruição Pública Gratuita",
+      "area_m2": 8937,
+      "area_label": "8 937 m²; 195 lugares ligeiros",
+      "short_summary": "Estacionamento público permeável em tout-venant a poente, junto à entrada norte.",
+      "description_paragraphs": [
+        "O estacionamento (Zona 23) tem 8 937 m² e 195 lugares ligeiros, segundo a planta de implantação. Fica a norte, a poente da linha de água, do lado oposto às hortas pedagógicas. É em tout-venant permeável. O estacionamento público é uma das obrigações da Mir Veika previstas no Protocolo de 2016.",
+        "O acesso faz-se a norte, pela A2 (sul), com ligação pela EN10-8 e pela Avenida António Sérgio às entradas pública e de serviço. Além dos lugares ligeiros, estão previstos lugares para autocarros, para mobilidade condicionada e de emergência.",
+        "A circulação interna faz-se a pé, de bicicleta e em veículos elétricos. A memória descritiva prevê percursos acessíveis e estacionamento reservado. Os valores de lugares variam entre fontes: 195 lugares ligeiros na planta e 207 lugares no total nos quadros da memória de julho de 2025."
+      ],
+      "highlights": [
+        "195 lugares ligeiros (planta LT-08-01)",
+        "8 937 m² em tout-venant permeável",
+        "Acesso a norte pela Av. António Sérgio",
+        "Mobilidade interna a pé, de bicicleta e em veículos elétricos"
+      ],
+      "map_pos": {
+        "x": 0.0858,
+        "z": 0.0491,
+        "width": 0.1548,
+        "depth": 0.1483,
+        "rotation_deg": -6.1,
+        "center": {
+          "x": 0.1589,
+          "z": 0.1188
+        },
+        "oriented_size_m": {
+          "length": 147.6,
+          "width": 87.6
+        },
+        "polygon": [
+          [
+            0.1683,
+            0.0491
+          ],
+          [
+            0.1841,
+            0.0511
+          ],
+          [
+            0.1988,
+            0.0638
+          ],
+          [
+            0.2157,
+            0.0907
+          ],
+          [
+            0.227,
+            0.1209
+          ],
+          [
+            0.2361,
+            0.1545
+          ],
+          [
+            0.2406,
+            0.1796
+          ],
+          [
+            0.2327,
+            0.192
+          ],
+          [
+            0.1101,
+            0.1974
+          ],
+          [
+            0.0971,
+            0.1847
+          ],
+          [
+            0.0903,
+            0.1612
+          ],
+          [
+            0.0858,
+            0.136
+          ],
+          [
+            0.0915,
+            0.1108
+          ],
+          [
+            0.1016,
+            0.0873
+          ],
+          [
+            0.1197,
+            0.0672
+          ],
+          [
+            0.1423,
+            0.0538
+          ]
+        ],
+        "polygon_lt150_px": [
+          [
+            2508,
+            826
+          ],
+          [
+            2536,
+            832
+          ],
+          [
+            2562,
+            870
+          ],
+          [
+            2592,
+            950
+          ],
+          [
+            2612,
+            1040
+          ],
+          [
+            2628,
+            1140
+          ],
+          [
+            2636,
+            1215
+          ],
+          [
+            2622,
+            1252
+          ],
+          [
+            2405,
+            1268
+          ],
+          [
+            2382,
+            1230
+          ],
+          [
+            2370,
+            1160
+          ],
+          [
+            2362,
+            1085
+          ],
+          [
+            2372,
+            1010
+          ],
+          [
+            2390,
+            940
+          ],
+          [
+            2422,
+            880
+          ],
+          [
+            2462,
+            840
+          ]
+        ]
+      },
+      "render_file": "renders/estacionamento.webp",
+      "render_source": "Regenerado no Higgsfield (gpt_image_2_6) em 24/12/2026 após validação com a planta LT-08-01; vista de sul para norte: estacionamento a poente, canal e hortas a nascente, entrada norte ao fundo.",
+      "map_pos_previous": {
+        "x": 0.096,
+        "z": 0.128,
+        "width": 0.131,
+        "depth": 0.13
+      },
+      "aerial_pin": {
+        "x": 25.5,
+        "y": 26
+      }
+    }
+  ],
+  "additional_zones": [
+    {
+      "id": "aldeamento-turistico",
+      "code": "Zona 14",
+      "name": "Aldeamento Turístico",
+      "category": "Exploração Náutica e Apoio",
+      "area_m2": 10743,
+      "area_label": "Recinto de 10 743 m²; 22 UA (16 T2 + 6 T1), 76 camas",
+      "short_summary": "Aldeamento de construções ligeiras sobre palafita na faixa poente, entre o limite poente e a linha de água.",
+      "description_paragraphs": [
+        "O aldeamento turístico (Zona 14) ocupa um recinto de 10 743 m² na faixa poente, entre o limite poente da parcela e a linha de água. Tem receção e piscinas no topo norte, um caminho serpenteante com unidades de alojamento isoladas e a área de serviço de autocaravanas (Zona 02, 17 lugares) no extremo sul.",
+        "Tem 22 unidades de alojamento (16 T2 + 6 T1), com 76 camas, em construções ligeiras sobrelevadas, de acordo com o princípio da palafita amovível."
+      ],
+      "highlights": [
+        "22 UA (16 T2 + 6 T1), 76 camas",
+        "Recinto de 10 743 m²",
+        "Construções ligeiras sobre palafita"
+      ],
+      "map_pos": {
+        "x": 0.2361,
+        "z": 0.3464,
+        "width": 0.0779,
+        "depth": 0.2202,
+        "rotation_deg": 0.0,
+        "center": {
+          "x": 0.2774,
+          "z": 0.4602
+        },
+        "oriented_size_m": {
+          "length": 222.2,
+          "width": 46.7
+        },
+        "polygon": [
+          [
+            0.2361,
+            0.3464
+          ],
+          [
+            0.3118,
+            0.3484
+          ],
+          [
+            0.314,
+            0.3693
+          ],
+          [
+            0.2993,
+            0.4297
+          ],
+          [
+            0.305,
+            0.4968
+          ],
+          [
+            0.314,
+            0.5572
+          ],
+          [
+            0.3118,
+            0.5666
+          ],
+          [
+            0.2609,
+            0.5646
+          ],
+          [
+            0.253,
+            0.5438
+          ],
+          [
+            0.2462,
+            0.4934
+          ],
+          [
+            0.2406,
+            0.4297
+          ],
+          [
+            0.2361,
+            0.376
+          ]
+        ],
+        "polygon_lt150_px": [
+          [
+            2628,
+            1712
+          ],
+          [
+            2762,
+            1718
+          ],
+          [
+            2766,
+            1780
+          ],
+          [
+            2740,
+            1960
+          ],
+          [
+            2750,
+            2160
+          ],
+          [
+            2766,
+            2340
+          ],
+          [
+            2762,
+            2368
+          ],
+          [
+            2672,
+            2362
+          ],
+          [
+            2658,
+            2300
+          ],
+          [
+            2646,
+            2150
+          ],
+          [
+            2636,
+            1960
+          ],
+          [
+            2628,
+            1800
+          ]
+        ]
+      },
+      "render_file": "renders/aldeamento-turistico.webp",
+      "render_source": "Reutilizado de renders_2026-11-27/05_aldeamento",
+      "map_pos_previous": {
+        "x": 0.212,
+        "z": 0.34,
+        "width": 0.104,
+        "depth": 0.228
+      },
+      "aerial_pin": {
+        "x": 28.5,
+        "y": 53
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+node_modules
+.next
+.pglite
+tsconfig.tsbuildinfo
+*.log
+.env
+.env.local
+.DS_Store
