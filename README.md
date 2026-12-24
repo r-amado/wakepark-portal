@@ -19,7 +19,7 @@ Os PDF estão em `private/documents/` e só são servidos depois de uma sessão 
 
 ## Explorar em 3D
 
-A vista lê `private/explore3d/zones.json` em cada pedido. O palco mostra `overview.aerial_video` em ciclo, com `overview.poster_file` como imagem inicial, num contentor com a proporção 1920/1086. Cada zona tem um pin em `aerial_pin.x` e `aerial_pin.y`, em percentagem da imagem. O norte fica no topo quando `orientation.north_deg` é 0. Os renders WebP e o vídeo ficam em `private/explore3d/renders/` e só saem por `/api/explore3d/` com sessão válida. O vídeo aceita pedidos `Range`.
+A vista lê `private/explore3d/zones.json` em cada pedido. O palco mostra `overview.aerial_video` em ciclo, com `overview.poster_file` como imagem inicial, num contentor com a proporção 1920/1086. Cada zona tem um pin em `aerial_pin.x` e `aerial_pin.y`, em percentagem da imagem. O norte fica no topo quando `orientation.north_deg` é 0. Os renders WebP e o vídeo de fundo ficam em `private/explore3d/renders/` e só saem por `/api/explore3d/` com sessão válida. O vídeo promocional completo fica em `private/explore3d/wakepark-drone-promo.mp4` e é servido em `/api/explore3d/wakepark-drone-promo.mp4`. Os vídeos aceitam pedidos `Range`.
 
 ## Desenvolvimento
 

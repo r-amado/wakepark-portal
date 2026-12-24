@@ -87,6 +87,8 @@ function clamp(value: number, min: number, max: number): number {
 export function Explore3D() {
   const viewportRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
+  const promoRef = useRef<HTMLElement>(null);
+  const promoVideoRef = useRef<HTMLVideoElement>(null);
   const [catalog, setCatalog] = useState<ExploreCatalog | null>(null);
   const [documents, setDocuments] = useState<DocumentRecord[]>([]);
   const [error, setError] = useState("");
@@ -285,6 +287,21 @@ export function Explore3D() {
           <p className="lede">{catalog.parcel}. {catalog.disclaimer}</p>
         </div>
         <div className="row">
+          <button
+            className="btn"
+            type="button"
+            onClick={() => {
+              const section = promoRef.current;
+              if (!section) return;
+              const header = document.querySelector(".topbar");
+              const offset = (header?.getBoundingClientRect().height ?? 80) + 16;
+              const top = section.getBoundingClientRect().top + window.scrollY - offset;
+              window.scrollTo({ top, behavior: "smooth" });
+              promoVideoRef.current?.focus({ preventScroll: true });
+            }}
+          >
+            Ver vídeo promocional completo (1 min)
+          </button>
           <button className="btn secondary" type="button" onClick={resetView}>Vista Aérea Global</button>
         </div>
       </div>
@@ -397,6 +414,28 @@ export function Explore3D() {
           </aside>
         )}
       </div>
+
+      <section className="explore-promo panel" id="video-promocional" ref={promoRef}>
+        <p className="eyebrow">Vídeo promocional</p>
+        <h2>Voo de drone sobre o Wake Park de Setúbal</h2>
+        <p className="lede">Versão completa, com a Serra da Arrábida a norte e o Estuário do Rio Sado a sul.</p>
+        <video
+          ref={promoVideoRef}
+          className="explore-promo-video"
+          controls
+          playsInline
+          preload="metadata"
+          poster="/api/explore3d/vista-aerea-global.webp"
+          tabIndex={0}
+        >
+          <source src="/api/explore3d/wakepark-drone-promo.mp4" type="video/mp4" />
+        </video>
+        <div className="row">
+          <a className="btn secondary" href="/api/explore3d/wakepark-drone-promo.mp4" download="wakepark-drone-promo.mp4">
+            Descarregar vídeo
+          </a>
+        </div>
+      </section>
 
       {lightbox && selected && (
         <div className="explore-zoom" role="dialog" aria-modal="true" aria-label={selected.name}>

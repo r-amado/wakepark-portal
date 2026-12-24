@@ -385,6 +385,16 @@ td .row .btn { white-space: nowrap; }
 .explore-docs h3 { margin: 0 0 6px; font-size: 16px; }
 .explore-docs ul { margin: 0; padding-left: 18px; }
 .explore-nav { margin-top: 12px; }
+.explore-promo { margin-top: 18px; scroll-margin-top: 96px; }
+.explore-promo h2 { margin: 0 0 8px; font-size: 24px; }
+.explore-promo-video {
+  display: block;
+  width: 100%;
+  max-height: min(72vh, 720px);
+  margin: 12px 0 14px;
+  background: #102028;
+  border: 1px solid var(--line);
+}
 .explore-zoom {
   position: fixed;
   inset: 0;

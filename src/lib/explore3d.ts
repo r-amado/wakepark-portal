@@ -122,9 +122,7 @@ export function parseMediaRange(header: string | null, size: number): MediaByteR
   return { start, end: Math.min(end, size - 1) };
 }
 
-export async function mediaFile(file: string): Promise<{ path: string; size: number; type: string } | null> {
-  const resolved = await allowedMedia(file);
-  if (!resolved) return null;
+async function statMedia(resolved: string, file: string): Promise<{ path: string; size: number; type: string } | null> {
   try {
     const handle = await open(resolved, "r");
     try {
@@ -137,6 +135,28 @@ export async function mediaFile(file: string): Promise<{ path: string; size: num
   } catch {
     return null;
   }
+}
+
+export async function mediaFile(file: string): Promise<{ path: string; size: number; type: string } | null> {
+  const resolved = await allowedMedia(file);
+  if (!resolved) return null;
+  return statMedia(resolved, file);
+}
+
+const CATCH_ALL_MEDIA: Record<string, string> = {
+  "wakepark-drone-promo.mp4": "wakepark-drone-promo.mp4",
+  "vista-aerea-global.webp": "renders/vista-aerea-global.webp",
+};
+
+export async function explorePathMedia(segments: string[]): Promise<{ path: string; size: number; type: string } | null> {
+  if (segments.length !== 1) return null;
+  const file = allowedMediaName(segments[0] ?? "");
+  if (!file) return null;
+  const relative = CATCH_ALL_MEDIA[file];
+  if (!relative) return null;
+  const resolved = path.resolve(ROOT, relative);
+  if (!resolved.startsWith(path.resolve(ROOT) + path.sep)) return null;
+  return statMedia(resolved, file);
 }
 
 export async function readMediaRange(filePath: string, start: number, end: number): Promise<Buffer> {
