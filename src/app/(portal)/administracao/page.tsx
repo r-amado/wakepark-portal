@@ -13,6 +13,7 @@ export default function AdministracaoPage() {
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const [issued, setIssued] = useState<{ email: string; code: string } | null>(null);
+  const [copied, setCopied] = useState(false);
 
   async function load() {
     const me = await fetch("/api/auth/me");
@@ -72,15 +73,28 @@ export default function AdministracaoPage() {
     await load();
   }
 
-  async function issueCode(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
+  async function copyText(value: string) {
+    try {
+      await navigator.clipboard.writeText(value);
+      setCopied(true);
+      setNotice("Código copiado. Pode enviá-lo por Outlook ou outro correio.");
+      return true;
+    } catch {
+      setCopied(false);
+      setNotice("Copie o código manualmente: o browser bloqueou a área de transferência.");
+      return false;
+    }
+  }
+
+  async function issueCodeFor(email: string, copyAfter = false) {
     setError("");
+    setNotice("");
     setIssued(null);
-    const form = new FormData(event.currentTarget);
+    setCopied(false);
     const response = await fetch("/api/admin/issue-code", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ email: form.get("email") }),
+      body: JSON.stringify({ email }),
     });
     const data = (await response.json()) as { error?: string; email?: string; code?: string };
     if (!response.ok || !data.code || !data.email) {
@@ -88,6 +102,13 @@ export default function AdministracaoPage() {
       return;
     }
     setIssued({ email: data.email, code: data.code });
+    if (copyAfter) await copyText(data.code);
+  }
+
+  async function issueCode(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    await issueCodeFor(String(form.get("email") ?? ""), true);
   }
 
   async function upload(event: FormEvent<HTMLFormElement>) {
@@ -139,15 +160,22 @@ export default function AdministracaoPage() {
             <button className="btn" type="submit">Guardar acesso</button>
           </form>
           <div className="table-wrap" style={{ marginTop: 16 }}>
-            <table>
+            <table className="allowlist-table">
               <thead><tr><th>Endereço</th><th>Entidade</th><th>Função</th><th></th></tr></thead>
               <tbody>
                 {entries.map((entry) => (
                   <tr key={entry.email}>
-                    <td>{entry.name ? `${entry.name} · ` : ""}{entry.email}</td>
-                    <td>{entry.organization || "—"}</td>
-                    <td>{entry.role === "admin" ? "Administração" : "Consulta"}</td>
-                    <td><button className="btn danger" type="button" onClick={() => removeEntry(entry.email)}>Remover</button></td>
+                    <td data-label="Endereço">{entry.name ? `${entry.name} · ` : ""}{entry.email}</td>
+                    <td data-label="Entidade">{entry.organization || "—"}</td>
+                    <td data-label="Função">{entry.role === "admin" ? "Administração" : "Consulta"}</td>
+                    <td data-label="Ações">
+                      <div className="row">
+                        <button className="btn secondary" type="button" onClick={() => issueCodeFor(entry.email, true)}>
+                          Gerar e copiar código
+                        </button>
+                        <button className="btn danger" type="button" onClick={() => removeEntry(entry.email)}>Remover</button>
+                      </div>
+                    </td>
                   </tr>
                 ))}
               </tbody>
@@ -157,15 +185,20 @@ export default function AdministracaoPage() {
 
         <section className="panel">
           <h2>Emitir código de acesso</h2>
-          <p className="small">Utilização única, válido durante 10 minutos. O código só é mostrado aqui, a um administrador autenticado.</p>
+          <p className="small">Utilização única, válido durante 10 minutos. O código só é mostrado aqui, a um administrador autenticado, para o enviar por Outlook ou outro correio enquanto o envio automático não estiver configurado.</p>
           <form onSubmit={issueCode}>
             <div className="field"><label htmlFor="issue-email">Endereço autorizado</label><input id="issue-email" name="email" type="email" required /></div>
-            <button className="btn secondary" type="submit">Gerar código</button>
+            <button className="btn secondary" type="submit">Gerar e copiar código</button>
           </form>
           {issued ? (
             <div className="note">
               <div>Código para {issued.email}</div>
               <div className="code-reveal">{issued.code}</div>
+              <div className="row" style={{ marginTop: 10 }}>
+                <button className="btn secondary" type="button" onClick={() => copyText(issued.code)}>
+                  {copied ? "Código copiado" : "Copiar código"}
+                </button>
+              </div>
               <div className="small">Entregue este código por um canal seguro. Expira em 10 minutos e só pode ser usado uma vez.</div>
             </div>
           ) : null}

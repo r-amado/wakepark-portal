@@ -11,7 +11,7 @@ Administradores iniciais:
 - `ricardo.amado@tyurama.com`
 - `ricardo@amado.com.pt`
 
-O envio do código usa Resend (`RESEND_API_KEY`, e opcionalmente `OTP_FROM_EMAIL`) ou SMTP (`SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `OTP_FROM_EMAIL`). Enquanto o envio não estiver configurado, um administrador entra com a chave de arranque (`PORTAL_BOOTSTRAP_KEY`) e pode emitir códigos no painel de administração. Os códigos nunca aparecem no ecrã público de entrada.
+O envio do código usa Resend (`RESEND_API_KEY`, e opcionalmente `OTP_FROM_EMAIL`) ou SMTP (`SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `OTP_FROM_EMAIL`). Enquanto o envio não estiver configurado, um administrador entra em `/entrar` com a chave de arranque (`PORTAL_BOOTSTRAP_KEY`) e, no painel de administração, acrescenta endereços autorizados e gera um código de 6 dígitos para copiar e enviar por Outlook. Os códigos nunca aparecem no ecrã público de entrada. Quando Resend ou SMTP ficam configurados, o pedido de código volta a enviar o correio automaticamente.
 
 ## Documentos
 

@@ -9,15 +9,16 @@ export function LoginForm() {
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
-  const [mailConfigured, setMailConfigured] = useState(true);
-  const [bootstrapOpen, setBootstrapOpen] = useState(false);
+  const [mailConfigured, setMailConfigured] = useState(false);
+  const [statusReady, setStatusReady] = useState(false);
   const [bootstrapKey, setBootstrapKey] = useState("");
 
   useEffect(() => {
     fetch("/api/auth/status")
       .then((response) => response.json())
       .then((data: { mailConfigured?: boolean }) => setMailConfigured(Boolean(data.mailConfigured)))
-      .catch(() => undefined);
+      .catch(() => setMailConfigured(false))
+      .finally(() => setStatusReady(true));
   }, []);
 
   async function requestCode(event: FormEvent) {
@@ -115,12 +116,36 @@ export function LoginForm() {
                 required
               />
             </div>
-            <button className="btn" type="submit" disabled={busy}>
-              {busy ? "A preparar…" : "Pedir código de acesso"}
-            </button>
+            <div className="row">
+              <button className="btn" type="submit" disabled={busy}>
+                {busy ? "A preparar…" : mailConfigured ? "Pedir código de acesso" : "Continuar"}
+              </button>
+              <button
+                className="btn secondary"
+                type="button"
+                onClick={() => {
+                  setError("");
+                  setMessage("");
+                  setStep("code");
+                }}
+              >
+                Já tenho um código
+              </button>
+            </div>
           </form>
         ) : (
           <form onSubmit={verify}>
+            <div className="field">
+              <label htmlFor="code-email">Endereço autorizado</label>
+              <input
+                id="code-email"
+                type="email"
+                autoComplete="email"
+                value={email}
+                onChange={(event) => setEmail(event.target.value)}
+                required
+              />
+            </div>
             <div className="field">
               <label htmlFor="code">Código de 6 dígitos</label>
               <input
@@ -148,28 +173,22 @@ export function LoginForm() {
         {message ? <p className="note">{message}</p> : null}
         {error ? <p className="error">{error}</p> : null}
 
-        {!mailConfigured ? (
+        {statusReady && !mailConfigured ? (
           <p className="small" style={{ marginTop: 16 }}>
-            O envio automático de códigos ainda não está ativo. Um administrador pode emitir um código
-            de utilização única no painel de administração.
+            O envio automático de códigos ainda não está ativo. Um administrador entra com a chave de
+            arranque e pode emitir um código de utilização única para cada endereço autorizado.
           </p>
         ) : null}
 
-        {!mailConfigured ? (
-          <p style={{ marginTop: 14 }}>
-            <button className="linkish" type="button" onClick={() => setBootstrapOpen((value) => !value)}>
-              Acesso de administração
-            </button>
-          </p>
-        ) : null}
-
-        {bootstrapOpen && !mailConfigured ? (
-          <form onSubmit={bootstrap} style={{ marginTop: 12 }}>
+        {statusReady && !mailConfigured ? (
+          <form onSubmit={bootstrap} style={{ marginTop: 18 }}>
+            <h2 style={{ fontSize: 20, margin: "0 0 10px" }}>Acesso de administração</h2>
             <div className="field">
               <label htmlFor="boot-email">Endereço de administrador</label>
               <input
                 id="boot-email"
                 type="email"
+                autoComplete="username"
                 value={email}
                 onChange={(event) => setEmail(event.target.value)}
                 required
