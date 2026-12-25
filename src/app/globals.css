@@ -134,6 +134,32 @@ nav a, .nav-btn {
   border: 1px solid transparent;
 }
 nav a.active, nav a:hover { border-color: var(--line); background: white; }
+nav a.nav-video {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+  font-weight: 700;
+}
+nav a.nav-video.active, nav a.nav-video:hover { background: var(--accent-2); border-color: var(--accent-2); color: white; }
+.video-page h1 { margin: 0 0 8px; font-size: 32px; }
+.video-page .lede { margin-bottom: 10px; }
+.video-page-player {
+  display: block;
+  width: 100%;
+  max-height: min(56vh, 540px);
+  margin: 4px 0 10px;
+  background: #102028;
+  border: 1px solid var(--line);
+}
+.explore-video-cta {
+  display: block;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 14px 16px;
+  margin: 0 0 16px;
+}
 .page { padding: 28px 0 48px; flex: 1; }
 .page-head { display: flex; justify-content: space-between; gap: 16px; align-items: flex-end; margin-bottom: 18px; }
 .page-head h1 { margin: 0; font-size: 32px; }
@@ -414,7 +440,8 @@ td .row .btn { white-space: nowrap; }
   .topbar { position: static; }
   .topbar-inner { align-items: flex-start; flex-direction: column; }
   .login-card { padding: 28px 18px; }
-  .page-head h1 { font-size: 28px; }
+  .page-head h1, .video-page h1 { font-size: 28px; }
+  .explore-video-cta { font-size: 17px; }
   .viewer { height: 70vh; }
   .explore-stage.with-panel { grid-template-columns: 1fr; }
   .aerial-pin-label { font-size: 10px; padding: 2px 6px; }

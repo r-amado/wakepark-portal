@@ -34,6 +34,7 @@ export function PortalShell({ children }: { children: React.ReactNode }) {
     { href: "/indice", label: "Índice geral" },
     { href: "/entidades", label: "Pesquisa por entidade" },
     { href: "/explorar", label: "Explorar em 3D" },
+    { href: "/video", label: "Vídeo" },
   ];
   if (user?.role === "admin") links.push({ href: "/administracao", label: "Administração" });
 
@@ -47,7 +48,11 @@ export function PortalShell({ children }: { children: React.ReactNode }) {
           </div>
           <nav>
             {links.map((link) => (
-              <Link key={link.href} href={link.href} className={pathname === link.href ? "active" : ""}>
+              <Link
+                key={link.href}
+                href={link.href}
+                className={`${pathname === link.href ? "active" : ""} ${link.href === "/video" ? "nav-video" : ""}`.trim()}
+              >
                 {link.label}
               </Link>
             ))}

@@ -87,8 +87,6 @@ function clamp(value: number, min: number, max: number): number {
 export function Explore3D() {
   const viewportRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
-  const promoRef = useRef<HTMLElement>(null);
-  const promoVideoRef = useRef<HTMLVideoElement>(null);
   const [catalog, setCatalog] = useState<ExploreCatalog | null>(null);
   const [documents, setDocuments] = useState<DocumentRecord[]>([]);
   const [error, setError] = useState("");
@@ -280,6 +278,9 @@ export function Explore3D() {
 
   return (
     <div className="explore-root">
+      <Link className="btn explore-video-cta" href="/video">
+        ▶ Ver Vídeo Promocional (1 min)
+      </Link>
       <div className="page-head">
         <div>
           <p className="eyebrow">Herdade das Santas</p>
@@ -287,21 +288,6 @@ export function Explore3D() {
           <p className="lede">{catalog.parcel}. {catalog.disclaimer}</p>
         </div>
         <div className="row">
-          <button
-            className="btn"
-            type="button"
-            onClick={() => {
-              const section = promoRef.current;
-              if (!section) return;
-              const header = document.querySelector(".topbar");
-              const offset = (header?.getBoundingClientRect().height ?? 80) + 16;
-              const top = section.getBoundingClientRect().top + window.scrollY - offset;
-              window.scrollTo({ top, behavior: "smooth" });
-              promoVideoRef.current?.focus({ preventScroll: true });
-            }}
-          >
-            Ver vídeo promocional completo (1 min)
-          </button>
           <button className="btn secondary" type="button" onClick={resetView}>Vista Aérea Global</button>
         </div>
       </div>
@@ -415,12 +401,11 @@ export function Explore3D() {
         )}
       </div>
 
-      <section className="explore-promo panel" id="video-promocional" ref={promoRef}>
+      <section className="explore-promo panel" id="video-promocional">
         <p className="eyebrow">Vídeo promocional</p>
         <h2>Voo de drone sobre o Wake Park de Setúbal</h2>
         <p className="lede">Versão completa, com a Serra da Arrábida a norte e o Estuário do Rio Sado a sul.</p>
         <video
-          ref={promoVideoRef}
           className="explore-promo-video"
           controls
           playsInline
