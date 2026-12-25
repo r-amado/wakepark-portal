@@ -1,0 +1,575 @@
+[
+ {
+  "id": "P01",
+  "date": "2016-01-20",
+  "date_display": "20/01/2016",
+  "entity": "Câmara Municipal de Setúbal",
+  "entities": [
+   "Câmara Municipal de Setúbal",
+   "Mir Veika, Lda."
+  ],
+  "direction": "CMS (interna)",
+  "title": "Proposta n.º 01/2016/DURB/DIPU – Deliberação n.º 15/16 (aprovação do protocolo e da minuta de arrendamento)",
+  "scope": "Proposta aprovada na reunião de Câmara n.º 02/2016, que autorizou a celebração do protocolo com a Mir Veika e aprovou a minuta do contrato de arrendamento da parcela da Herdade de Santas. Anexo II da certidão de 03/10/2025.",
+  "pages": 3,
+  "filename": "DW05_2016-01-20_CMS_Proposta_01-2016_Deliberacao_15-16.pdf",
+  "size_bytes": 982217,
+  "source": "Docs WakePark.pdf, pp. 8–10"
+ },
+ {
+  "id": "P02",
+  "date": "2016-02-29",
+  "date_display": "29/02/2016",
+  "entity": "Câmara Municipal de Setúbal",
+  "entities": [
+   "Câmara Municipal de Setúbal",
+   "Mir Veika, Lda."
+  ],
+  "direction": "CMS ↔ Mir Veika",
+  "title": "Protocolo entre a Câmara Municipal de Setúbal e a Mir Veika, Lda.",
+  "scope": "Protocolo para a instalação do Wake Park Setúbal numa parcela municipal de 269 400 m² na Herdade de Santas, com as obrigações das partes e a previsão do arrendamento. Cópia digital do exemplar assinado.",
+  "pages": 6,
+  "filename": "D01_2016-02-29_Protocolo_CMS_MirVeika_e_minuta_arrendamento.pdf",
+  "size_bytes": 925129,
+  "source": "Cronologia CMS 29/11/2026 (D01); também em Docs WakePark.pdf, pp. 11–16 (cópia certificada)"
+ },
+ {
+  "id": "P03",
+  "date": "2016-03-01",
+  "date_display": "2016 (minuta, não assinada)",
+  "entity": "Câmara Municipal de Setúbal",
+  "entities": [
+   "Câmara Municipal de Setúbal",
+   "Mir Veika, Lda."
+  ],
+  "direction": "CMS ↔ Mir Veika (minuta)",
+  "title": "Minuta do contrato de arrendamento para fins não habitacionais com prazo certo",
+  "scope": "Minuta do contrato de arrendamento da parcela de 269 400 m² entre o Município e a Mir Veika (prazo de 10 anos renovável, renda, obrigações). Anexo IV da certidão de 03/10/2025.",
+  "pages": 10,
+  "filename": "DW07_2016_Minuta_contrato_arrendamento_CMS_MirVeika.pdf",
+  "size_bytes": 2256296,
+  "source": "Docs WakePark.pdf, pp. 17–26"
+ },
+ {
+  "id": "P04",
+  "date": "2018-12-01",
+  "date_display": "dezembro/2018",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "Geodiscover"
+  ],
+  "direction": "Mir Veika (estudo técnico)",
+  "title": "Estudo hidrológico e hidráulico (rev. 1)",
+  "scope": "Estudo hidrológico e hidráulico do terreno do Wake Park.",
+  "pages": 26,
+  "filename": "D02_2018-12_Estudo_hidrologico_e_hidraulico_rev1.pdf",
+  "size_bytes": 2529255,
+  "source": "Cronologia CMS 29/11/2026 (D02)"
+ },
+ {
+  "id": "P05",
+  "date": "2018-12-02",
+  "date_display": "dezembro/2018",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "Geodiscover"
+  ],
+  "direction": "Mir Veika (estudo técnico)",
+  "title": "Estudo hidrogeológico (Geodiscover)",
+  "scope": "Relatório hidrogeológico da Geodiscover sobre as Praias do Sado / Herdade de Santas.",
+  "pages": 11,
+  "filename": "D03_2018-12_Estudo_hidrogeologico_Geodiscover.pdf",
+  "size_bytes": 874962,
+  "source": "Cronologia CMS 29/11/2026 (D03)"
+ },
+ {
+  "id": "P06",
+  "date": "2018-12-06",
+  "date_display": "06/12/2018",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "Geodiscover"
+  ],
+  "direction": "Mir Veika (estudo técnico)",
+  "title": "Ensaio de poço G8 (anexo Geodiscover)",
+  "scope": "Anexo ao estudo hidrogeológico com o ensaio de poço G8.",
+  "pages": 1,
+  "filename": "D04_2018-12-06_Ensaio_de_poco_G8_anexo_Geodiscover.pdf",
+  "size_bytes": 196542,
+  "source": "Cronologia CMS 29/11/2026 (D04)"
+ },
+ {
+  "id": "P07",
+  "date": "2019-07-18",
+  "date_display": "18/07/2019 (DIA); Declaração CMS 29/11/2019",
+  "entity": "CCDR LVT",
+  "entities": [
+   "CCDR LVT",
+   "Câmara Municipal de Setúbal",
+   "Mir Veika, Lda."
+  ],
+  "direction": "CCDR LVT → Mir Veika; CMS → Mir Veika",
+  "title": "DIA – Declaração de Impacte Ambiental e Declaração n.º 69/2019 da CMS",
+  "scope": "DIA favorável condicionada da CCDR LVT (projeto em estudo prévio), precedida da Declaração n.º 69/2019 da CMS sobre o enquadramento no PDM.",
+  "pages": 12,
+  "filename": "D05_2019-07-18_DIA_CCDR-LVT_e_Declaracao_CMS_69-2019.pdf",
+  "size_bytes": 803880,
+  "source": "Cronologia CMS 29/11/2026 (D05); a DIA também em Docs WakePark.pdf, pp. 27–35 (Anexo V)"
+ },
+ {
+  "id": "P08",
+  "date": "2019-09-01",
+  "date_display": "setembro/2019",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "Gomes/F Arquitectos, Lda."
+  ],
+  "direction": "Mir Veika (projeto)",
+  "title": "Memória descritiva e justificativa de arquitetura MDQS.1 (junção de elementos)",
+  "scope": "Memória descritiva de arquitetura do Wake Park / aldeamento turístico, de Gomes/F Arquitectos, incluindo quadros de áreas e a lista de entidades consultadas no EIA.",
+  "pages": 41,
+  "filename": "D06_2019-09_Memoria_descritiva_MDQS1.pdf",
+  "size_bytes": 2103106,
+  "source": "Cronologia CMS 29/11/2026 (D06); também em Docs WakePark.pdf, pp. 37–77 (Anexo VII)"
+ },
+ {
+  "id": "P09",
+  "date": "2019-09-02",
+  "date_display": "s/d (anexo à Deliberação 420/2019)",
+  "entity": "Câmara Municipal de Setúbal",
+  "entities": [
+   "Câmara Municipal de Setúbal",
+   "Mir Veika, Lda.",
+   "Gomes/F Arquitectos, Lda."
+  ],
+  "direction": "CMS (anexo de deliberação)",
+  "title": "Anexo I – Planta de localização sobre Carta Militar",
+  "scope": "Planta de localização do projeto sobre a Carta Militar de Portugal (folhas 454/455).",
+  "pages": 1,
+  "filename": "DW04_2019_Anexo_I_Planta_localizacao_Carta_Militar.pdf",
+  "size_bytes": 515064,
+  "source": "Docs WakePark.pdf, p. 7"
+ },
+ {
+  "id": "P10",
+  "date": "2019-09-03",
+  "date_display": "s/d (anexo à Deliberação 420/2019)",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "Gomes/F Arquitectos, Lda.",
+   "Câmara Municipal de Setúbal"
+  ],
+  "direction": "Mir Veika (projeto)",
+  "title": "Anexo VI – Plano geral de arquitetura do Wake Park Setúbal",
+  "scope": "Planta geral de implantação do Wake Park, anexa à Deliberação 420/2019.",
+  "pages": 1,
+  "filename": "DW09_2019_Anexo_VI_Plano_geral_arquitetura.pdf",
+  "size_bytes": 373379,
+  "source": "Docs WakePark.pdf, p. 36"
+ },
+ {
+  "id": "P11",
+  "date": "2019-12-11",
+  "date_display": "11/12/2019 (AM 17/01/2020)",
+  "entity": "Câmara Municipal de Setúbal",
+  "entities": [
+   "Câmara Municipal de Setúbal",
+   "Assembleia Municipal de Setúbal",
+   "Mir Veika, Lda."
+  ],
+  "direction": "CMS / AM (deliberação)",
+  "title": "Proposta n.º 57/2019 – Deliberação n.º 420/2019: reconhecimento do interesse público municipal",
+  "scope": "Reconhecimento, pela Câmara e pela Assembleia Municipal, do interesse público municipal da instalação do Wake Park na Herdade de Santas.",
+  "pages": 4,
+  "filename": "D07_2019-12-11_CMS_Deliberacao_420-2019_interesse_publico_municipal.pdf",
+  "size_bytes": 555971,
+  "source": "Cronologia CMS 29/11/2026 (D07); também em Docs WakePark.pdf, pp. 2–5"
+ },
+ {
+  "id": "P12",
+  "date": "2019-12-17",
+  "date_display": "17/12/2019",
+  "entity": "Câmara Municipal de Setúbal",
+  "entities": [
+   "Câmara Municipal de Setúbal"
+  ],
+  "direction": "CMS (certidão)",
+  "title": "Certidão de conformidade da Deliberação n.º 420/2019",
+  "scope": "Certidão da CMS (Paulo Jorge Simões Hortênsio) de que a fotocópia da deliberação, com 4 folhas e um CD, está conforme o original.",
+  "pages": 1,
+  "filename": "DW03_2019-12-17_CMS_Certidao_conformidade_deliberacao.pdf",
+  "size_bytes": 171569,
+  "source": "Docs WakePark.pdf, p. 6"
+ },
+ {
+  "id": "P13",
+  "date": "2020-01-20",
+  "date_display": "20/01/2020 (afixação 21/01/2020)",
+  "entity": "Assembleia Municipal de Setúbal",
+  "entities": [
+   "Assembleia Municipal de Setúbal",
+   "Câmara Municipal de Setúbal"
+  ],
+  "direction": "AM (edital)",
+  "title": "Edital n.º 02/2020 da Assembleia Municipal de Setúbal",
+  "scope": "Edital das deliberações da sessão extraordinária da AM de 17/01/2020, incluindo a aprovação da Deliberação 420/19, e certidão de afixação.",
+  "pages": 3,
+  "filename": "DW11_2020-01-20_AM_Setubal_Edital_02-2020.pdf",
+  "size_bytes": 496922,
+  "source": "Docs WakePark.pdf, pp. 78–80"
+ },
+ {
+  "id": "P14",
+  "date": "2021-06-01",
+  "date_display": "2021 (sem data impressa, posterior a 07/04/2021)",
+  "entity": "Câmara Municipal de Setúbal",
+  "entities": [
+   "Câmara Municipal de Setúbal",
+   "Mir Veika, Lda."
+  ],
+  "direction": "CMS → entidades (declaração)",
+  "title": "Declaração da CMS sobre o projeto e a inexistência de alternativas de localização",
+  "scope": "Declaração da CMS (Arq.ª Rita Pinheiro de Carvalho) sobre a titularidade municipal da parcela, o interesse público, o uso público e a conservação, e a inexistência de outras propriedades municipais adequadas.",
+  "pages": 3,
+  "filename": "D26_2021_CM-Setubal_Declaracao_Sem-Alternativas_ENRA.pdf",
+  "size_bytes": 472247,
+  "source": "Enviada pelo Ricardo a 24/12/2026; OneDrive Tyurama Companies/Restauração/WakeboardPark"
+ },
+ {
+  "id": "P15",
+  "date": "2023-03-28",
+  "date_display": "28/03/2023",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "AmbiPar / laboratório de ensaios"
+  ],
+  "direction": "Mir Veika (estudo técnico)",
+  "title": "Relatório de ensaios de caracterização de solos e águas",
+  "scope": "Relatório de ensaios de solos e águas do projeto Wake Park.",
+  "pages": 16,
+  "filename": "D08_2023-03-28_Relatorio_ensaios_solos_e_aguas_AmbiPar.pdf",
+  "size_bytes": 3843590,
+  "source": "Cronologia CMS 29/11/2026 (D08)"
+ },
+ {
+  "id": "P16",
+  "date": "2023-06-20",
+  "date_display": "20/06/2023",
+  "entity": "CCDR LVT",
+  "entities": [
+   "CCDR LVT",
+   "Mir Veika, Lda."
+  ],
+  "direction": "CCDR LVT → Mir Veika",
+  "title": "Ofício da CCDR LVT sobre a prorrogação da DIA (S08588-202306)",
+  "scope": "Ofício da CCDR LVT relativo ao pedido de prorrogação da validade da DIA.",
+  "pages": 1,
+  "filename": "D09_2023-06-20_CCDR-LVT_Oficio_prorrogacao_DIA.pdf",
+  "size_bytes": 97337,
+  "source": "Cronologia CMS 29/11/2026 (D09)"
+ },
+ {
+  "id": "P17",
+  "date": "2023-06-21",
+  "date_display": "junho/2023",
+  "entity": "CCDR LVT",
+  "entities": [
+   "CCDR LVT",
+   "Mir Veika, Lda."
+  ],
+  "direction": "CCDR LVT → Mir Veika",
+  "title": "Decisão de prorrogação da DIA (validade até 19/07/2027)",
+  "scope": "Decisão da CCDR LVT que prorroga a validade da DIA até 19/07/2027.",
+  "pages": 4,
+  "filename": "D10_2023-06_CCDR-LVT_Decisao_prorrogacao_DIA_validade_2027-07-19.pdf",
+  "size_bytes": 260918,
+  "source": "Cronologia CMS 29/11/2026 (D10)"
+ },
+ {
+  "id": "P18",
+  "date": "2024-07-01",
+  "date_display": "julho/2024",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "Gomes/F Arquitectos, Lda.",
+   "DRAPLVT",
+   "ENRAN / DGADR"
+  ],
+  "direction": "Mir Veika → DRAPLVT / ENRAN",
+  "title": "Memória descritiva do pedido RAN (RAN-RRIP/2/2024)",
+  "scope": "Memória descritiva que instrui o pedido de utilização não agrícola de solos RAN.",
+  "pages": 51,
+  "filename": "D11_2024-07_Memoria_descritiva_pedido_RAN.pdf",
+  "size_bytes": 1208691,
+  "source": "Cronologia CMS 29/11/2026 (D11)"
+ },
+ {
+  "id": "P19",
+  "date": "2025-02-10",
+  "date_display": "2025",
+  "entity": "CCDR LVT",
+  "entities": [
+   "CCDR LVT",
+   "ENRAN / DGADR",
+   "Mir Veika, Lda."
+  ],
+  "direction": "CCDR LVT ↔ ENRAN → Mir Veika",
+  "title": "Questões da ENRAN (135.ª reunião) transmitidas pela CCDR LVT",
+  "scope": "Cópia do email/comunicação da CCDR LVT com as questões levantadas pela ENRAN na 135.ª reunião.",
+  "pages": 3,
+  "filename": "D12_2025_CCDR-LVT_Questoes_da_ENRAN_135a_reuniao.pdf",
+  "size_bytes": 172498,
+  "source": "Cronologia CMS 29/11/2026 (D12)"
+ },
+ {
+  "id": "P20",
+  "date": "2025-03-25",
+  "date_display": "25/03/2025 (válida até 25/03/2029)",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "Registo Comercial (IRN)"
+  ],
+  "direction": "Mir Veika (documento societário)",
+  "title": "Certidão permanente do registo comercial da Mir Veika, Lda.",
+  "scope": "Certidão permanente da Mir Veika, Lda. (NIPC 513802967), com sócios, gerência e inscrições. Enviada pela Mir Veika ao Ricardo a 03/11/2026.",
+  "pages": 6,
+  "filename": "D27_2025-03-25_MirVeika_Certidao_permanente_registo_comercial.pdf",
+  "size_bytes": 182895,
+  "source": "Email da Mir Veika de 03/11/2026 (caixa pessoal)"
+ },
+ {
+  "id": "P21",
+  "date": "2025-07-01",
+  "date_display": "julho/2025",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "Gomes/F Arquitectos, Lda.",
+   "ENRAN / DGADR"
+  ],
+  "direction": "Mir Veika → ENRAN",
+  "title": "Memória descritiva de julho de 2025",
+  "scope": "Memória descritiva atualizada enviada no âmbito dos esclarecimentos à ENRAN.",
+  "pages": 57,
+  "filename": "D13_2025-07_Memoria_descritiva_julho_2025.pdf",
+  "size_bytes": 1491925,
+  "source": "Cronologia CMS 29/11/2026 (D13)"
+ },
+ {
+  "id": "P22",
+  "date": "2025-07-17",
+  "date_display": "17/07/2025",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "Gomes/F Arquitectos, Lda."
+  ],
+  "direction": "Mir Veika (projeto)",
+  "title": "Planta de implantação (88/2025)",
+  "scope": "Planta de implantação do projeto.",
+  "pages": 1,
+  "filename": "D14_2025-07-17_Planta_de_implantacao.pdf",
+  "size_bytes": 4828048,
+  "source": "Cronologia CMS 29/11/2026 (D14)"
+ },
+ {
+  "id": "P23",
+  "date": "2025-07-23",
+  "date_display": "23/07/2025",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "CCDR LVT"
+  ],
+  "direction": "Mir Veika → CCDR LVT",
+  "title": "Resposta da Mir Veika à CCDR LVT",
+  "scope": "Resposta da Mir Veika às questões colocadas pela CCDR LVT / ENRAN.",
+  "pages": 2,
+  "filename": "D15_2025-07-23_MirVeika_Resposta_a_CCDR-LVT.pdf",
+  "size_bytes": 122670,
+  "source": "Cronologia CMS 29/11/2026 (D15)"
+ },
+ {
+  "id": "P24",
+  "date": "2025-07-28",
+  "date_display": "28/07/2025",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "Câmara Municipal de Setúbal"
+  ],
+  "direction": "Mir Veika → CMS",
+  "title": "Pedido de certidão à Câmara Municipal de Setúbal",
+  "scope": "Pedido da Mir Veika de certidão comprovativa de que a Deliberação 420/2019 se mantém válida.",
+  "pages": 1,
+  "filename": "D16_2025-07-28_Pedido_de_certidao_a_CMS.pdf",
+  "size_bytes": 213604,
+  "source": "Cronologia CMS 29/11/2026 (D16)"
+ },
+ {
+  "id": "P25",
+  "date": "2025-10-03",
+  "date_display": "03/10/2025",
+  "entity": "Câmara Municipal de Setúbal",
+  "entities": [
+   "Câmara Municipal de Setúbal",
+   "Assembleia Municipal de Setúbal",
+   "Mir Veika, Lda.",
+   "CCDR LVT",
+   "Gomes/F Arquitectos, Lda."
+  ],
+  "direction": "CMS → Mir Veika",
+  "title": "Certidão da CMS da Deliberação n.º 420/2019 com todos os anexos (= \"Docs WakePark.pdf\")",
+  "scope": "Certidão de 79 folhas que confirma que a Deliberação 420/2019 se mantém válida, com os anexos: deliberação, planta de localização, Proposta 01/2016, protocolo, minuta de arrendamento, DIA, plano geral e memória descritiva de arquitetura, e edital da AM. É o ficheiro \"Docs WakePark.pdf\" carregado pelo Ricardo.",
+  "pages": 80,
+  "filename": "D17_2025-10-03_CMS_Certidao_Deliberacao_420-2019_e_Protocolo.pdf",
+  "size_bytes": 13190835,
+  "source": "Cronologia CMS 29/11/2026 (D17); conteúdo igual ao \"Docs WakePark.pdf\" do OneDrive (só muda a data de modificação nos metadados)"
+ },
+ {
+  "id": "P26",
+  "date": "2025-10-27",
+  "date_display": "27/10/2025",
+  "entity": "ENRAN / DGADR",
+  "entities": [
+   "ENRAN / DGADR",
+   "Mir Veika, Lda."
+  ],
+  "direction": "ENRAN → Mir Veika",
+  "title": "Projeto de decisão da ENRAN (202/EN-RAN/2025) e ata da 137.ª reunião",
+  "scope": "Projeto de decisão desfavorável da ENRAN ao pedido RAN, com prazo de audiência prévia.",
+  "pages": 9,
+  "filename": "D18_2025-10-27_ENRAN_Projeto_de_decisao.pdf",
+  "size_bytes": 1121021,
+  "source": "Cronologia CMS 29/11/2026 (D18)"
+ },
+ {
+  "id": "P27",
+  "date": "2025-11-13",
+  "date_display": "13/11/2025",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "ENRAN / DGADR"
+  ],
+  "direction": "Mir Veika → ENRAN",
+  "title": "Resposta da Mir Veika em audiência prévia",
+  "scope": "Resposta da Mir Veika ao projeto de decisão desfavorável.",
+  "pages": 4,
+  "filename": "D19_2025-11-13_MirVeika_Resposta_em_audiencia_previa.pdf",
+  "size_bytes": 104513,
+  "source": "Cronologia CMS 29/11/2026 (D19)"
+ },
+ {
+  "id": "P28",
+  "date": "2025-12-05",
+  "date_display": "05/12/2025",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "DGADR"
+  ],
+  "direction": "Mir Veika → DGADR",
+  "title": "Pedido de reunião ao Diretor-Geral da DGADR",
+  "scope": "Pedido de reunião para discutir as questões da ENRAN.",
+  "pages": 2,
+  "filename": "D20_2025-12-05_MirVeika_Pedido_de_reuniao_DGADR.pdf",
+  "size_bytes": 53310,
+  "source": "Cronologia CMS 29/11/2026 (D20)"
+ },
+ {
+  "id": "P29",
+  "date": "2025-12-31",
+  "date_display": "31/12/2025",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "ENRAN / DGADR"
+  ],
+  "direction": "Mir Veika → ENRAN",
+  "title": "Pedido de revogação do despacho e suspensão do procedimento",
+  "scope": "Pedido de revogação do despacho e de suspensão até à alteração do PDM.",
+  "pages": 2,
+  "filename": "D21_2025-12-31_MirVeika_Pedido_de_revogacao_e_suspensao.pdf",
+  "size_bytes": 179966,
+  "source": "Cronologia CMS 29/11/2026 (D21)"
+ },
+ {
+  "id": "P30",
+  "date": "2026-07-08",
+  "date_display": "08/07/2026 (ofício 6808/26)",
+  "entity": "Câmara Municipal de Setúbal",
+  "entities": [
+   "Câmara Municipal de Setúbal",
+   "Mir Veika, Lda."
+  ],
+  "direction": "CMS → Mir Veika",
+  "title": "Ficha de ponderação DP 11 – Deliberação n.º 300/2026 (2.ª alteração ao PDM)",
+  "scope": "Ponderação da participação DP 11 da Mir Veika na discussão pública da 2.ª alteração ao PDM.",
+  "pages": 6,
+  "filename": "D22_2026-07-08_CMS_Ficha_DP11_Deliberacao_300-2026.pdf",
+  "size_bytes": 1646600,
+  "source": "Cronologia CMS 29/11/2026 (D22)"
+ },
+ {
+  "id": "P31",
+  "date": "2026-07-29",
+  "date_display": "29/07/2026",
+  "entity": "ENRAN / DGADR",
+  "entities": [
+   "ENRAN / DGADR",
+   "Secretário de Estado da Agricultura",
+   "Mir Veika, Lda."
+  ],
+  "direction": "ENRAN → Mir Veika",
+  "title": "Indeferimento da ENRAN (ofício 117/EN-RAN/2026) com ofício 54 e despacho do SEA",
+  "scope": "Indeferimento final do pedido RAN e arquivamento, com o despacho de concordância do Secretário de Estado.",
+  "pages": 10,
+  "filename": "D23_2026-07-29_ENRAN_Indeferimento_e_despacho_SEA.pdf",
+  "size_bytes": 3001374,
+  "source": "Cronologia CMS 29/11/2026 (D23)"
+ },
+ {
+  "id": "P32",
+  "date": "2026-11-05",
+  "date_display": "05/11/2026",
+  "entity": "Mir Veika, Lda.",
+  "entities": [
+   "Mir Veika, Lda.",
+   "ENRAN / DGADR",
+   "Ministro da Agricultura e Mar"
+  ],
+  "direction": "Mir Veika → Ministro da Agricultura e Mar (via ENRAN)",
+  "title": "Recurso hierárquico da Mir Veika com os Docs. 1 a 4",
+  "scope": "Recurso hierárquico facultativo contra o indeferimento, com os documentos anexos 1 a 4.",
+  "pages": 129,
+  "filename": "D24_2026-11-05_MirVeika_Recurso_hierarquico.pdf",
+  "size_bytes": 18736985,
+  "source": "Cronologia CMS 29/11/2026 (D24)"
+ },
+ {
+  "id": "P33",
+  "date": "2026-11-16",
+  "date_display": "16/11/2026",
+  "entity": "ENRAN / DGADR",
+  "entities": [
+   "ENRAN / DGADR",
+   "Mir Veika, Lda."
+  ],
+  "direction": "ENRAN → Mir Veika",
+  "title": "Rejeição liminar do recurso (ofício 197/EN-RAN/2026)",
+  "scope": "A ENRAN rejeita liminarmente o recurso hierárquico.",
+  "pages": 2,
+  "filename": "D25_2026-11-16_ENRAN_Rejeicao_do_recurso.pdf",
+  "size_bytes": 381600,
+  "source": "Cronologia CMS 29/11/2026 (D25)"
+ }
+]
