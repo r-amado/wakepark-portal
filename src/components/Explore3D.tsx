@@ -44,13 +44,13 @@ const LABEL_SIDE: Record<string, string> = {
 
 const NARROW_SIDE: Record<string, string> = {
   "lago-principal": "right",
-  "pista-iniciacao": "right",
+  "pista-iniciacao": "top",
   "bar-restaurante": "bottom",
-  "piscina-ondas": "right",
-  "hortas-pedagogicas": "top",
+  "piscina-ondas": "left",
+  "hortas-pedagogicas": "left",
   "lazer-publico": "left",
   "sapal-aves": "top",
-  estacionamento: "top",
+  estacionamento: "right",
   "aldeamento-turistico": "left",
 };
 
@@ -72,8 +72,10 @@ const MIN_ZOOM = 1;
 const MAX_ZOOM = 3.2;
 const FOCUS_ZOOM = 2.15;
 
+const MEDIA_VERSION = "5";
+
 function mediaUrl(file: string): string {
-  return `/api/explore3d/renders/${file.split("/").pop()}`;
+  return `/api/explore3d/renders/${file.split("/").pop()}?v=${MEDIA_VERSION}`;
 }
 
 function zonesOf(catalog: ExploreCatalog): ExploreZone[] {
@@ -145,7 +147,7 @@ export function Explore3D() {
       const pins = [...viewport.querySelectorAll<HTMLButtonElement>(".aerial-pin")].filter((pin) => !pin.hidden);
       const bounds = viewport.getBoundingClientRect();
       const dots = pins.map((pin) => pin.querySelector(".aerial-pin-dot")?.getBoundingClientRect()).filter((rect): rect is DOMRect => Boolean(rect));
-      const chrome = [viewport.querySelector(".explore-controls"), viewport.querySelector(".explore-north")]
+      const chrome = [(viewport.parentElement ?? viewport).querySelector(".explore-controls"), viewport.querySelector(".explore-north")]
         .map((node) => node?.getBoundingClientRect())
         .filter((rect): rect is DOMRect => Boolean(rect));
       const placed: DOMRect[] = [];
@@ -302,6 +304,7 @@ export function Explore3D() {
       </div>
 
       <div className={`explore-stage ${selected ? "with-panel" : ""}`}>
+        <div className="explore-map">
         <div className="explore-viewport" ref={viewportRef}>
           <div
             className={`explore-aerial-stage ${zoom > 1 ? "is-zoomed" : ""}`}
@@ -344,6 +347,7 @@ export function Explore3D() {
           </div>
 
           <div className="explore-north" aria-label={`Norte, ${north} graus`}>N</div>
+        </div>
           <div className="explore-controls">
             <button type="button" onClick={() => changeZoom(0.35)} aria-label="Aproximar">+</button>
             <button type="button" onClick={() => changeZoom(-0.35)} aria-label="Afastar">−</button>
@@ -410,13 +414,13 @@ export function Explore3D() {
           controls
           playsInline
           preload="metadata"
-          poster="/api/explore3d/vista-aerea-global.webp"
+          poster="/api/explore3d/vista-aerea-global.webp?v=5"
           tabIndex={0}
         >
-          <source src="/api/explore3d/wakepark-drone-promo.mp4" type="video/mp4" />
+          <source src="/api/explore3d/wakepark-drone-promo.mp4?v=5" type="video/mp4" />
         </video>
         <div className="row">
-          <a className="btn secondary" href="/api/explore3d/wakepark-drone-promo.mp4" download="wakepark-drone-promo.mp4">
+          <a className="btn secondary" href="/api/explore3d/wakepark-drone-promo.mp4?v=5" download="wakepark-drone-promo.mp4">
             Descarregar vídeo
           </a>
         </div>

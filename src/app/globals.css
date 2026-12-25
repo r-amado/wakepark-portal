@@ -285,6 +285,7 @@ td .row .btn { white-space: nowrap; }
   gap: 14px;
 }
 .explore-stage.with-panel { grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.75fr); }
+.explore-map { position: relative; }
 .explore-viewport {
   position: relative;
   width: 100%;
@@ -445,7 +446,14 @@ td .row .btn { white-space: nowrap; }
   .viewer { height: 70vh; }
   .explore-stage.with-panel { grid-template-columns: 1fr; }
   .aerial-pin-label { font-size: 10px; padding: 2px 6px; }
+  .explore-controls {
+    position: static;
+    left: auto;
+    bottom: auto;
+    margin-top: 8px;
+  }
   .explore-controls button { padding: 5px 8px; font-size: 13px; }
+  .aerial-pin:not(.selected) .aerial-pin-label { display: none; }
   .admin-grid .row .btn, .doc-card .btn, td .btn { width: auto; }
   table { font-size: 13.5px; }
   th, td { padding: 8px 8px; }
